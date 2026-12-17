@@ -1,0 +1,27 @@
+{
+  "name": "ジュンビブツ｜行事・実験の準備物と在庫",
+  "short_name": "ジュンビブツ",
+  "description": "物品：名前・分類（実験器具・薬品・消耗品・行事用品・文具）・置き場所（棚・箱）・数・単位・最低数（これより少ないと買う）・メモ（注意・業者）。出し入れ：使った（−）・買った（＋）・数え直し（＝）を日付と理由つきで記録、出し入れの履歴。セット",
+  "id": "/junbibutsu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0e7490",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
